@@ -1,0 +1,92 @@
+/* Estilos para offcanvas */
+.offcanvas {
+    transition: transform 0.3s ease-in-out;
+}
+
+.offcanvas-header {
+    background: linear-gradient(135deg, #000000 0%, #480090 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+}
+
+.offcanvas-header .offcanvas-title i {
+    margin-right: 8px;
+}
+
+.offcanvas-header .btn-close {
+    filter: brightness(0) invert(1);
+    opacity: 0.8;
+}
+
+.offcanvas-header .btn-close:hover {
+    opacity: 1;
+}
+
+.offcanvas-body {
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+}
+
+/* Estilos para tarjetas dentro del offcanvas */
+.offcanvas-body .card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.offcanvas-body .card-header {
+    background: linear-gradient(135deg, #000000 0%, #480090 100%);
+    color: white;
+    border-bottom: none;
+    font-weight: 500;
+    padding: 12px 15px;
+}
+
+.offcanvas-body .card-header i {
+    margin-right: 8px;
+}
+
+.offcanvas-body .card-body {
+    padding: 15px;
+}
+
+/* Estilos para tablas dentro del offcanvas */
+.offcanvas-body .table-borderless th {
+    color: #6c757d;
+    font-weight: 500;
+    width: 40%;
+}
+
+.offcanvas-body .badge.bg-success {
+    font-size: 1.1rem;
+    padding: 8px 15px;
+}
+
+/* Estilos para botones dentro del offcanvas */
+.offcanvas-body .btn-outline-primary {
+    border-color: #667eea;
+    color: #667eea;
+}
+
+.offcanvas-body .btn-outline-primary:hover {
+    background: linear-gradient(135deg, #000000 0%, #480090 100%);
+    border-color: #667eea;
+    color: white;
+}
+
+.offcanvas-body .btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.offcanvas-body .btn-outline-danger:hover {
+    background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%);
+    border-color: #dc3545;
+    color: white;
+}
+
+.offcanvas-body .d-grid {
+    gap: 10px;
+}
